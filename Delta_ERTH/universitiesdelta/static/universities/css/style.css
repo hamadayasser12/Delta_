@@ -1,0 +1,240 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+a,
+a:hover,
+a:focus {
+    color: inherit;
+}
+
+span {
+    display: inline-block;
+}
+
+img{
+  width: 100%;
+}
+
+
+/* NAV */
+.navbar {
+        background-color: transparent !important;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    
+  .navbar.nav-scrolled {
+    background-color:  #052f60ef !important; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 10px 0; 
+}
+    .navbar-brand {
+        font-weight: bold;
+        color: white!important; 
+        font-size: 24px;
+    }
+    .nav-link {
+        color: white !important;
+        margin-left: 20px;
+    }
+    .nav-link:hover {
+        color: #e5c100 !important;
+    }
+
+/* HEADR */
+
+header{
+    height: 100vh;
+  background-image: url("/static/universities/imgs/bg.jpg");
+  background-size: cover;
+  background-position: center;
+   background-color:rgba(0, 0, 0, 0.8);
+  background-blend-mode: multiply;
+}
+
+
+
+h1{
+    font-size: 60px;
+}
+#home p{
+font-size: 
+60px; 
+
+}
+.typing-text {
+  font-size: 1.8rem;
+  margin-top: 20px;
+  position: relative;
+  height: 40px;
+  overflow: hidden;
+}
+
+.typing-text .word {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  animation: changeWord 6s linear infinite;
+}
+
+.typing-text .word:nth-child(1) { animation-delay: 0s; }
+.typing-text .word:nth-child(2) { animation-delay: 2s; }
+.typing-text .word:nth-child(3) { animation-delay: 4s; }
+
+@keyframes changeWord {
+  0%   { opacity: 0; transform: translateY(100%); }
+  10%  { opacity: 1; transform: translateY(0); }
+  30%  { opacity: 1; transform: translateY(0); }
+  40%  { opacity: 0; transform: translateY(-100%); }
+  100% { opacity: 0; }
+}
+/* END HEADR */
+
+/* ABOUT */
+
+.text-gold { color: var(--main-gold); }
+
+.info-card {
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card i {
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+.btn-custom {
+  padding: 10px 30px;
+  font-weight: 400;
+  border: 1px solid #000;
+  border-radius: 5px;
+  transition: all 0.4s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-black {
+  background-color: #000;
+  color: #fff;
+}
+
+.btn-black:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.btn-white {
+  background-color: #fff;
+  color: #000;
+}
+
+.btn-white:hover {
+ background-color: #000;
+  color: #fff;
+}
+/* end about */
+
+/* portofolio */
+
+.card-hover {
+  transition: transform 0.3s ease;
+}
+.card-hover:hover {
+  transform: scale(1.05);
+}
+
+
+/* Numbers Section */
+.numbers {
+    background-color: #f8f9fa !important;
+    overflow: hidden; 
+}
+
+.numbers .item {
+    transition: all 0.4s ease-in-out;
+}
+
+.numbers .item:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+
+.scholarship-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px !important;
+    overflow: hidden;
+}
+
+.scholarship-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.scholarship-card ul li {
+    padding: 10px 0;
+    border-bottom: 1px dotted #eee;
+}
+
+.scholarship-card ul li:last-child {
+    border-bottom: none;
+}
+
+body {
+    font-family: 'Rubik', sans-serif !important;
+}
+
+
+#News .card {
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+}
+
+#News .card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+#News .badge {
+    font-weight: 400;
+    padding: 8px 12px;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand, .nav-link {
+    font-family: 'Rubik', sans-serif !important;
+    font-weight: 700; 
+   color: #052f60ef
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #eef3f9;
+    color: #02438d;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(2, 67, 141, 0.1);
+}
+
+.accordion-item {
+    overflow: hidden; /* عشان الحواف تطلع دائرية مظبوطة */
+}
+
+.accordion-button {
+    font-family: 'Rubik', sans-serif;
+    padding: 20px;
+}

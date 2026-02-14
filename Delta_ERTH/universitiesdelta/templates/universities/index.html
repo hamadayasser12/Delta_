@@ -1,0 +1,534 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إرث</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="{% static 'universities/css/all.min.css' %}" />
+<link rel="stylesheet" href="{% static 'universities/css/bootstrap.min.css' %}" />
+<link rel="stylesheet" href="{% static 'universities/css/style.css' %}" />
+    <style>
+        
+
+
+        html, body {
+            overflow-x: hidden;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; 
+        }
+
+        .navbar {
+            transition: all 0.4s ease-in-out;
+        }
+
+     
+        .navbar.scrolled {
+            background-color: #004085 !important;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 10px 0;
+        }
+
+        .navbar.scrolled .nav-link, 
+        .navbar.scrolled .navbar-brand {
+            color: white !important;
+        }
+    </style>
+</head>
+<body>
+
+
+    
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">Delta Memory</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Portfolio">الجامعات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- اول سكشن 1 -->
+    <header id="home" class="vh-100 d-flex justify-content-center align-items-center">
+        <div class="container text-center text-white">
+            <p class="fw-semibold">التطور التاريخي لجامعات الدلتا التعليمية </p>
+            <h2 class="typing-text text-white">
+                <span class="word">جامعة الدلتا </span>
+                <span class="word">جامعة سفنكس </span>
+                <span class="word">جامعة وادي النيل </span>
+            </h2>
+        </div>
+    </header>
+   <!--    end      -->
+
+
+
+    <!-- 2 سكشن -->
+    <section id="About" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 text-center mb-4 mb-lg-0">
+                    <div class="img-wrapper shadow-lg">
+                        <img src="{% static 'universities/imgs/hero.jpg' %}" alt="د. محمد ربيع ناصر" class="img-fluid ">
+                    </div>
+                </div>
+                <div class="col-lg-7 ps-lg-5 text-end"> 
+                    <h6 class="text-gold fw-bold text-uppercase">القادة والمؤسسون</h6>
+                    <h2 class="section-title mb-4">دكتور محمد ربيع ناصر</h2>
+                    <p class="text-muted mb-4 fs-5"> رئيس مجلس أمناء جامعة الدلتا ومؤسسها، ورائد التعليم الخاص في منطقة الدلتا وصعيد مصر وجامعة وادي النيل بالفيوم</p>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="info-card p-3 shadow-sm bg-white border-start border-4 border-primary">
+                                <i class="bi bi-mortarboard-fill fs-3 text-primary"></i>
+                                <h5 class="mt-2">تأسيس الجامعات</h5>
+                                <p class="small text-muted mb-0">مؤسس جامعة الدلتا (2007) ورئيس مجلس أمناء جامعة سفنكس بأسيوط.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="info-card p-3 shadow-sm bg-white border-start border-4 border-warning">
+                                <i class="bi bi-people-fill fs-3 text-warning"></i>
+                                <h5 class="mt-2">أكثر من 11,000 طالب</h5>
+                                <p class="small text-muted mb-0">يقود منظومة تعليمية تضم آلاف الطلاب في مختلف التخصصات.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="info-card p-3 shadow-sm bg-white border-start border-4 border-info">
+                                <i class="bi bi-building-fill fs-3 text-info"></i>
+                                <h5 class="mt-2">التخصصات والكليات</h5>
+                                <p class="small text-muted mb-0">تشمل المنظومة كليات: الطب، الهندسة، الذكاء الاصطناعي، الصيدلة، وإدارة الأعمال.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!--    end   -->
+
+
+
+    <!-- 3 سكشن  -->
+    <section id="Portfolio" class="py-5">
+        <div class="container text-center">
+            <h3 class="section-title display-4 fw-bold">جامعاتنا</h3>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="card card-hover shadow-sm h-100">
+                        <img src="{% static 'universities/imgs/our 3.jpg' %}" class="card-img-top" alt="جامعة الدلتا">
+                        <div class="card-body">
+                            <h5 class="card-title">جامعة الدلتا</h5>
+                            <a href="{% url 'delta-university' %}" class="btn btn-primary">اقرأ المزيد</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-hover shadow-sm h-100">
+                        <img src="{% static 'universities/imgs/our 2.jpg' %}" class="card-img-top" alt="جامعة سفنكس">
+                        <div class="card-body">
+                            <h5 class="card-title">جامعة سفنكس</h5>
+                            <a href="{% url 'sphinx-university' %}" class="btn btn-primary">اقرأ المزيد</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-hover shadow-sm h-100">
+                        <img src="{% static 'universities/imgs/our 1.webp' %}" class="card-img-top" alt="جامعة وادي النيل">
+                        <div class="card-body">
+                            <h5 class="card-title">جامعة وادي النيل</h5>
+                            <a href="{% url 'nile-valley' %}" class="btn btn-primary">اقرأ المزيد</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!--    end    -->
+
+
+<!--   4 سكشن   -->
+    <section class="numbers py-5 bg-light">
+        <div class="container">
+            <div class="row g-4 text-center justify-content-center">
+                <div class="col-md-3">
+                    <div class="item p-4 shadow-sm bg-white rounded-4 border-bottom border-primary border-4">
+                        <i class="fa fa-users fs-2 text-primary"></i>
+                        <h3 class="counter fw-bold mt-2" data-target="11000">0</h3>
+                        <p class="text-muted fw-bold">طالب وطالبة</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="item p-4 shadow-sm bg-white rounded-4 border-bottom border-warning border-4">
+                        <i class="fa fa-university fs-2 text-warning"></i>
+                        <h3 class="counter fw-bold mt-2" data-target="9">0</h3>
+                        <p class="text-muted fw-bold">كلية متخصصة</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="item p-4 shadow-sm bg-white rounded-4 border-bottom border-success border-4">
+                        <i class="fa fa-graduation-cap fs-2 text-success"></i>
+                        <h3 class="counter fw-bold mt-2" data-target="5000">0</h3>
+                        <p class="text-muted fw-bold">خريج متميز</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="item p-4 shadow-sm bg-white rounded-4 border-bottom border-info border-4">
+                        <i class="fa fa-calendar fs-2 text-info"></i>
+                        <h3 class="counter fw-bold mt-2" data-target="19">0</h3>
+                        <p class="text-muted fw-bold">عام من العطاء</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!--    end    -->
+
+
+
+<!-- سكشن 5 -->
+<section id="Scholarships" class="py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title display-4 fw-bold">برامج المنح الدراسية</h2>
+            <p class="text-muted">ندعم المتفوقين والمبدعين في مسيرتهم التعليمية عبر جامعاتنا</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 scholarship-card border-0 shadow-sm">
+                    <div class="card-header bg-primary text-white text-center py-3">
+                        <h5 class="mb-0">جامعة الدلتا</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>منح أوائل الثانوية العامة (خصم 100%)</li>
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>منح المتفوقين رياضياً</li>
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>خصومات لأبناء الشهداء والعاملين</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 scholarship-card border-0 shadow-sm">
+                    <div class="card-header bg-success text-white text-center py-3">
+                        <h5 class="mb-0">جامعة سفنكس</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-success me-2"></i>منح لأبناء محافظة أسيوط والصعيد</li>
+                            <li><i class="bi bi-check2-circle text-success me-2"></i>منح التفوق الأكاديمي السنوي</li>
+                            <li><i class="bi bi-check2-circle text-success me-2"></i>خصومات خاصة للأشقاء</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 scholarship-card border-0 shadow-sm">
+                    <div class="card-header bg-info text-white text-center py-3">
+                        <h5 class="mb-0">جامعة وادي النيل</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-info me-2"></i>منح دعم البحث العلمي والابتكار</li>
+                            <li><i class="bi bi-check2-circle text-info me-2"></i>منح الحالات الإنسانية والاجتماعية</li>
+                            <li><i class="bi bi-check2-circle text-info me-2"></i>خصم السداد المبكر للمصروفات</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end -->
+
+<section id="News" class="py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title display-4 fw-bold" style="color: #02438d;">آخر الأخبار والفعاليات</h2>
+            <p class="text-muted fs-5">تابع أحدث المستجدات الرسمية مباشرة من المصدر</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm overflow-hidden card-hover">
+                    <img src="{% static 'universities/imgs/new 3.webp' %}" class="card-img-top" alt="جامعة وادي النيل" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2">جامعة وادي النيل</span>
+                        <h5 class="card-title fw-bold" style="color: #02438d;">إنجاز عالمي لرئيس الجامعة وفتح باب القبول</h5>
+                        <p class="card-text text-muted small">إدراج رئيس الجامعة ضمن أفضل 2% من علماء العالم بتصنيف ستانفورد 2025، مع إعلان مصروفات العام الدراسي الجديد...</p>
+                        <a href="https://nilevalley.edu.eg/" target="_blank" class="text-decoration-none fw-bold">اقرأ المزيد في الموقع الرسمي <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 text-muted small">9 فبراير 2026</div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm overflow-hidden card-hover">
+                    <img src="{% static 'universities/imgs/new 1.jpeg' %}" class="card-img-top" alt="جامعة سفنكس" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">جامعة سفنكس</span>
+                        <h5 class="card-title fw-bold" style="color: #02438d;">آخر مستجدات جامعة سفنكس بالصعيد</h5>
+                        <p class="card-text text-muted small">متابعة الفعاليات الأكاديمية والتدريبات الميدانية بكلية الصيدلة وطب الأسنان والتمريض...</p>
+                        <a href="https://sphinx.edu.eg/news" target="_blank" class="text-decoration-none fw-bold">اقرأ المزيد في الموقع الرسمي <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 text-muted small">7 فبراير 2026</div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm overflow-hidden card-hover">
+                    <img src="{% static 'universities/imgs/new2.jpg' %}" class="card-img-top" alt="جامعة الدلتا" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <span class="badge bg-info mb-2 text-white">جامعة الدلتا</span>
+                        <h5 class="card-title fw-bold" style="color: #02438d;">أخبار وفعاليات جامعة الدلتا للعلوم والتكنولوجيا</h5>
+                        <p class="card-text text-muted small">تغطية شاملة لمؤتمرات الجامعة والابتكارات الطلابية والقبول والتسجيل للعام الجديد...</p>
+                        <a href="https://new.deltauniv.edu.eg/ar/News/Index" target="_blank" class="text-decoration-none fw-bold">اقرأ المزيد في الموقع الرسمي <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 text-muted small">5 فبراير 2026</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="https://new.deltauniv.edu.eg/ar/News/Index" target="_blank" class="btn btn-outline-primary px-5 py-2 fw-bold" style="border-radius: 30px; border-color: #02438d; color: #02438d;">
+                مشاهدة كافة الأخبار <i class="bi bi-grid-3x3-gap ms-2"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- اسئله -->
+<section id="FAQ" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title display-5 fw-bold">الأسئلة الشائعة</h2>
+            <p class="text-muted">كل ما تود معرفته عن الالتحاق بجامعاتنا</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="accordion shadow-sm" id="accordionFAQ">
+                    <div class="accordion-item border-0 mb-3 rounded shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                هل الشهادات الممنوحة من الجامعات معتمدة دولياً؟
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body text-muted">
+                                نعم، جميع الشهادات معتمدة من المجلس الأعلى للجامعات المصرية، ولدينا شراكات دولية مع جامعات كبرى مثل جامعة بليموث البريطانية لضمان جودة التعليم ومواكبته للمعايير العالمية.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 mb-3 rounded shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                ما هي الأوراق المطلوبة للتقديم للطلاب الجدد؟
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body text-muted">
+                                الأوراق الأساسية هي: أصل شهادة الثانوية العامة (أو ما يعادلها)، أصل شهادة الميلاد، 6 صور شخصية، نموذج 2 جند (للذكور)، وصورة البطاقة الشخصية.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 mb-3 rounded shadow-sm">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                هل توفر الجامعة سكناً للطلاب المغتربين؟
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body text-muted">
+                                نعم، توفر الجامعات الثلاث سكناً فندقياً مجهزاً بالكامل للطلاب والطالبات، مع توفير خدمات الانتقال (الباصات) والتغذية والأمن على مدار الساعة.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+ <!--  سكشن 5   -->
+    <section id="Contact" class="py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title display-4 fw-bold">تواصل معنا</h2>
+        </div>
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow p-4">
+
+                    {% if messages %}
+                        {% for message in messages %}
+                            <div class="alert alert-success text-center">
+                                {{ message }}
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+
+                    <form id="contact-form" method="POST" action="">
+                        {% csrf_token %}
+                        <div class="row g-3 text-end">
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">الاسم</label>
+                                <input type="text" name="name" class="form-control" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">الايميل</label>
+                                <input type="email" name="email" class="form-control" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold">الموضوع</label>
+                                <input type="text" name="subject" class="form-control" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold">الرسالة</label>
+                                <textarea name="message" class="form-control" rows="4" required></textarea>
+                            </div>
+
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary px-5">إرسال</button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--   end   -->
+
+
+ <!-- سكشن 6 -->
+ <section id="Team" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title display-4 fw-bold">كلمة شكر وتقدير</h2>
+            <p class="text-muted fs-5">بفضل جهود هؤلاء المبدعين، أصبح مشروع "إرث" واقعاً ملموساً يوثق تاريخنا التعليمي</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4 col-lg-3">
+                <div class="team-card text-center">
+                    <div class="team-img-wrapper mb-3">
+                        <img src="{% static 'universities/imgs/eng2.jpeg' %}" alt="اسم الشخص" class="img-fluid rounded-circle shadow">
+                        <div class="team-overlay">
+                        </div>
+                    </div>
+                    <h5 class="fw-bold mb-1">المهندسة إنجي </h5>
+                    <p class="text-primary small">  المشرف الثاني</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+                <div class="team-card text-center">
+                    <div class="team-img-wrapper mb-3">
+                        <img src="{% static 'universities/imgs/d abdo.jpeg' %}" alt="اسم الشخص" class="img-fluid rounded-circle shadow">
+                        <div class="team-overlay">
+                              <p class="mb-0">شكراً لمساهمتك العظيمة</p>
+                        </div>
+                    </div>
+                    <h5 class="fw-bold mb-1">الدكتور عبدالوهاب الراعي</h5>
+                    <p class="text-primary small">المشرف العام </p>
+                </div>
+            </div>
+
+           <div class="col-md-4 col-lg-3">
+                <div class="team-card text-center">
+                    <div class="team-img-wrapper mb-3">
+                        <img src="{% static 'universities/imgs/eng 1.jpeg' %}" alt="اسم الشخص" class="img-fluid rounded-circle shadow">
+                        <div class="team-overlay">
+                        </div>
+                    </div>
+                    <h5 class="fw-bold mb-1">المهندس محمود خالد</h5>
+                    <p class="text-primary small">  المشرف الأول </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end -->
+
+ 
+    <footer class="py-4 border-top bg-white">
+        <div class="container d-flex justify-content-between align-items-center flex-column flex-md-row">
+            <p class="mb-0 text-muted small">&copy; 2026 Delta Memory team 12 - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+
+    <script src="{% static 'universities/js/bootstrap.bundle.min.js' %}"></script>
+    <script>
+      
+    //   سكربت 
+        document.addEventListener("DOMContentLoaded", () => {
+            const counters = document.querySelectorAll('.counter');
+            const runCounter = (el) => {
+                const target = parseInt(el.getAttribute('data-target'));
+                let count = 0;
+                const update = () => {
+                    count += target / 100;
+                    if (count < target) {
+                        el.innerText = Math.floor(count);
+                        requestAnimationFrame(update);
+                    } else { el.innerText = target.toLocaleString() + "+"; }
+                };
+                update();
+            };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => { if (entry.isIntersecting) { runCounter(entry.target); observer.unobserve(entry.target); } });
+            }, { threshold: 0.5 });
+            counters.forEach(c => observer.observe(c));
+        });
+
+        
+
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+    <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/698f63e23a5ba51c3b88c07b/1jhc1sbcn';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
